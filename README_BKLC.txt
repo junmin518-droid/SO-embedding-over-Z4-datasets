@@ -3,7 +3,7 @@
 Each block begins with
 
 ```text
-TARGET i | BKLC [n,k,d]
+TARGET i | BKLC [n,k,d] (for Z4_embedding_BKLC_dataset)
 ```
 
 - `TARGET i`: index of the input code in the search list.
